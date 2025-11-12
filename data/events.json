@@ -1,0 +1,10 @@
+[
+  {
+    "id": "evt1",
+    "user_email": "phuc@example.com",
+    "title": "[#Di hoc] Thực hành phòng máy",
+    "start": "2025-11-07T10:00:22+00:00",
+    "end": "2025-11-07T11:00:22+00:00",
+    "description": "Vật dụng: USB, tai nghe"
+  }
+]

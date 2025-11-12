@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Admin",
+    "email": "admin@example.com",
+    "face_id": "admin",
+    "role": "admin"
+  },
+  {
+    "id": 4,
+    "name": "Test",
+    "email": "test@example.com",
+    "face_id": "test",
+    "role": "member"
+  },
+  {
+    "id": 5,
+    "name": "TCT",
+    "email": "truongtrivn123@gmail.com",
+    "face_id": "TCT",
+    "role": "admin"
+  }
+]

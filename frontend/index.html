@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Reminder – Chọn vai trò</title>
+
+    <!-- Tailwind CSS CDN (dev) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                200: "#bfdbfe",
+                300: "#93c5fd",
+                400: "#60a5fa",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                800: "#1e40af",
+                900: "#1e3a8a",
+              },
+            },
+            boxShadow: {
+              soft: "0 10px 25px rgba(59, 130, 246, 0.15)" /* blue-500 */,
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Trang trí nền + glass (chỉ thay đổi giao diện) -->
+    <style>
+      :root {
+        --blue-100: #dbeafe;
+        --blue-200: #bfdbfe;
+        --blue-300: #93c5fd;
+        --blue-400: #60a5fa;
+        --blue-500: #3b82f6;
+      }
+      /* Noise SVG nhẹ để nền có chiều sâu */
+      .bg-noise {
+        --noise: url("data:image/svg+xml;utf8,\
+          <svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'>\
+            <filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter>\
+            <rect width='100%' height='100%' filter='url(%23n)' opacity='0.03'/>\
+          </svg>");
+        background-image: var(--noise);
+        background-size: 160px 160px;
+        mix-blend-mode: soft-light;
+        opacity: 0.9;
+      }
+      /* Các lớp nền xanh dương “petal” + pattern chấm tròn */
+      .bg-petal {
+        position: fixed;
+        inset: 0;
+        z-index: -2;
+        background: radial-gradient(
+            1200px 600px at -10% -20%,
+            rgba(96, 165, 250, 0.22),
+            transparent 60%
+          ),
+          radial-gradient(
+            1000px 500px at 110% 0%,
+            rgba(59, 130, 246, 0.2),
+            transparent 60%
+          ),
+          radial-gradient(
+            800px 600px at 50% 110%,
+            rgba(96, 165, 250, 0.18),
+            transparent 60%
+          ),
+          linear-gradient(
+            180deg,
+            #f0f7ff 0%,
+            var(--blue-100) 30%,
+            var(--blue-200) 100%
+          );
+      }
+      .bg-pattern {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background-image: radial-gradient(
+            circle at 20px 20px,
+            rgba(59, 130, 246, 0.1) 2px,
+            transparent 2px
+          ),
+          radial-gradient(
+            circle at 60px 60px,
+            rgba(96, 165, 250, 0.1) 2px,
+            transparent 2px
+          );
+        background-size: 80px 80px, 80px 80px;
+        mix-blend-mode: soft-light;
+      }
+
+      /* Glass cards */
+      .glass {
+        background: rgba(255, 255, 255, 0.75);
+        -webkit-backdrop-filter: blur(8px);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        border-radius: 1.25rem;
+        box-shadow: 0 12px 30px rgba(59, 130, 246, 0.12);
+      }
+      .glass-strong {
+        background: rgba(255, 255, 255, 0.6);
+        -webkit-backdrop-filter: blur(12px);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.55);
+        border-radius: 1.25rem;
+        box-shadow: 0 12px 36px rgba(59, 130, 246, 0.16);
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen text-slate-800 relative">
+    <!-- Nền trang trí -->
+    <div class="bg-petal"></div>
+    <div class="bg-pattern bg-noise"></div>
+
+    <!-- CORS tip -->
+    <div id="cors-tip" class="hidden relative z-10">
+      <div class="glass border-b border-amber-200/60 text-amber-900">
+        <div
+          class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3"
+        >
+          <div class="text-sm">
+            Bạn đang mở bằng <code>http://127.0.0.1:PORT</code>. Backend chỉ cho
+            phép <code>http://localhost:PORT</code> hoặc mở file trực tiếp
+            (origin <code>null</code>) ⇒ dễ bị CORS.
+          </div>
+          <button
+            id="btn-switch-localhost"
+            class="shrink-0 rounded-lg bg-amber-600 text-white px-3 py-1.5 hover:bg-amber-700 text-sm shadow-soft"
+          >
+            Chuyển sang localhost
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="max-w-4xl mx-auto px-4 py-10 relative z-10">
+      <header class="mb-8">
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-medium shadow-soft"
+        >
+          Smart Reminder
+        </div>
+        <h1
+          class="text-3xl md:text-4xl font-extrabold tracking-tight mt-3 bg-clip-text text-transparent bg-gradient-to-r from-brand-500 to-indigo-600"
+        >
+          Chọn vai trò / Chạy thử nhanh
+        </h1>
+        <p class="text-slate-600 mt-2">
+          Chọn vai trò hoặc chạy thử nhanh để kiểm tra camera + nhắc việc.
+        </p>
+      </header>
+
+      <!-- Navigation cards -->
+      <section class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a
+          href="./member.html"
+          class="group block rounded-2xl border border-white/60 glass p-6 hover:shadow-lg transition"
+        >
+          <div class="flex items-center justify-between">
+            <h2 class="text-xl font-semibold">Vào trang Member</h2>
+            <span class="text-brand-500 group-hover:translate-x-1 transition"
+              >→</span
+            >
+          </div>
+          <p class="mt-2 text-slate-600">
+            Cá nhân hoá nhãn (Label) & vật dụng mặc định. Chạy nhận diện/nhắc.
+          </p>
+        </a>
+
+        <a
+          href="./admin.html"
+          class="group block rounded-2xl border border-white/60 glass p-6 hover:shadow-lg transition"
+        >
+          <div class="flex items-center justify-between">
+            <h2 class="text-xl font-semibold">Vào trang Admin</h2>
+            <span class="text-brand-500 group-hover:translate-x-1 transition"
+              >→</span
+            >
+          </div>
+          <p class="mt-2 text-slate-600">
+            Quản lý người dùng (thêm/sửa/xoá). Test nhanh nhận diện/nhắc.
+          </p>
+        </a>
+      </section>
+
+      <!-- Quick Smoke Test (đồng bộ UI camera với admin.html) -->
+      <section class="mt-8">
+        <div class="rounded-2xl border border-white/60 glass-strong p-6">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="text-lg font-semibold">Thử chạy nhanh (/run)</h3>
+              <p class="text-slate-600 mt-1">
+                Mặc định KHÔNG dùng camera (tránh lỗi khi
+                <code>embeddings/</code> trống). Đảm bảo backend đang chạy:
+                <code class="bg-white/70 px-2 py-1 rounded ring-1 ring-white/70"
+                  >uvicorn server:app --reload</code
+                >
+              </p>
+            </div>
+            <button
+              id="btn-health"
+              class="rounded-lg border border-brand-200/70 px-3 py-2 text-sm hover:bg-brand-50/80"
+            >
+              Ping /health
+            </button>
+          </div>
+
+          <div class="mt-4 grid grid-cols-1 md:grid-cols-4 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700"
+                >Hours lookahead</label
+              >
+              <input
+                id="hours"
+                type="number"
+                min="0.5"
+                step="0.5"
+                value="2"
+                class="mt-1 w-full rounded-lg border-slate-300 focus:ring-2 focus:ring-brand-400 focus:border-brand-400 bg-white/80"
+              />
+            </div>
+
+            <div class="flex items-center gap-3">
+              <input
+                id="use_google"
+                type="checkbox"
+                class="h-4 w-4 accent-brand-500"
+                checked
+              />
+              <label for="use_google" class="text-sm text-slate-700 select-none"
+                >Use Google Calendar</label
+              >
+            </div>
+
+            <div class="flex items-center gap-3">
+              <input
+                id="enable_tts"
+                type="checkbox"
+                class="h-4 w-4 accent-brand-500"
+              />
+              <label for="enable_tts" class="text-sm text-slate-700 select-none"
+                >Enable TTS</label
+              >
+            </div>
+
+            <div class="flex items-center gap-3">
+              <input
+                id="use_camera"
+                type="checkbox"
+                class="h-4 w-4 accent-brand-500"
+              />
+              <label
+                for="use_camera"
+                class="text-sm text-slate-700 select-none"
+              >
+                Dùng camera (bật khi đã có ảnh trong <code>embeddings/</code>)
+              </label>
+            </div>
+          </div>
+
+          <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700"
+                >Chọn user sẵn có</label
+              >
+              <select
+                id="user_select"
+                class="mt-1 w-full rounded-lg border-slate-300 focus:ring-2 focus:ring-brand-400 focus:border-brand-400 bg-white/80"
+              >
+                <option value="">— Tải từ /users —</option>
+              </select>
+              <p class="mt-1 text-xs text-slate-500">
+                Chọn user để tự điền <code>face_id</code>. Nếu để trống hoặc
+                không chọn, bạn có thể nhập tay bên dưới.
+              </p>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium text-slate-700"
+                >face_id (dùng khi tắt camera)</label
+              >
+              <input
+                id="face_id"
+                type="text"
+                placeholder="ví dụ: phuc"
+                class="mt-1 w-full rounded-lg border-slate-300 focus:ring-2 focus:ring-brand-400 focus:border-brand-400 bg-white/80"
+              />
+              <p class="mt-1 text-xs text-slate-500">
+                💡 Nếu gặp lỗi liên quan camera/nhận diện: tắt “Dùng camera” và
+                nhập face_id.
+              </p>
+            </div>
+          </div>
+
+          <!-- CAMERA PREVIEW (đồng nhất kiểu admin.html) -->
+          <div id="q-cam-wrap" class="mt-4 hidden">
+            <div class="rounded-lg border border-white/60 glass p-3">
+              <div class="flex items-center justify-between mb-2">
+                <div class="text-sm text-slate-600">
+                  Preview camera (trình duyệt). Bạn có thể
+                  <span class="font-semibold">Chụp ảnh</span> để nhận diện 1 lần
+                  hoặc bật <span class="font-semibold">Auto (1s)</span>.
+                </div>
+                <span id="q-cam-status" class="text-xs text-slate-500"
+                  >Camera preview: tắt</span
+                >
+              </div>
+              <div
+                class="relative aspect-video rounded-lg overflow-hidden bg-black shadow"
+              >
+                <video
+                  id="q-cam"
+                  autoplay
+                  muted
+                  playsinline
+                  class="w-full h-full object-cover"
+                ></video>
+                <img
+                  id="q-shot-img"
+                  alt="Ảnh đã chụp (nhận diện 1 lần)"
+                  class="hidden absolute inset-0 w-full h-full object-cover"
+                />
+                <canvas id="q-canvas" class="hidden"></canvas>
+              </div>
+
+              <div class="mt-3 flex flex-wrap items-center gap-2">
+                <button
+                  id="btn-quick-snap"
+                  class="rounded-lg bg-slate-900 text-white px-3 py-2 hover:bg-slate-800 disabled:opacity-50 shadow"
+                  disabled
+                >
+                  📸 Chụp &amp; Nhận diện
+                </button>
+                <button
+                  id="btn-quick-retake"
+                  class="rounded-lg border border-slate-200 px-3 py-2 hover:bg-slate-50 disabled:opacity-50"
+                  disabled
+                >
+                  ↺ Chụp lại (mở lại camera)
+                </button>
+
+                <div class="mx-2 h-5 w-px bg-slate-200 hidden md:block"></div>
+
+                <button
+                  id="btn-auto-start"
+                  class="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-emerald-800 hover:bg-emerald-100 disabled:opacity-50"
+                  disabled
+                >
+                  ▶ Auto (1s)
+                </button>
+                <button
+                  id="btn-auto-stop"
+                  class="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-rose-800 hover:bg-rose-100 disabled:opacity-50"
+                  disabled
+                >
+                  ⏹ Dừng Auto
+                </button>
+
+                <span id="auto-indicator" class="text-xs text-slate-500"
+                  >—</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 flex flex-wrap items-center gap-3">
+            <button
+              id="btn-run"
+              class="inline-flex items-center gap-2 rounded-lg bg-brand-500 text-white px-4 py-2 hover:bg-brand-600 disabled:opacity-50 shadow-soft"
+            >
+              <span id="run-icon">▶</span>
+              <span>Nhận diện & Nhắc ngay</span>
+            </button>
+
+            <div class="text-xs text-slate-600">
+              Mẹo: Mở file này trực tiếp (origin <code>null</code>) hoặc dùng
+              <code>http://localhost:XXXX</code> thay vì
+              <code>http://127.0.0.1:XXXX</code> để tránh CORS.
+            </div>
+          </div>
+
+          <!-- Result panel -->
+          <div id="result" class="mt-6 hidden">
+            <div
+              class="rounded-xl border border-white/60 bg-white/70 p-4 shadow-soft"
+            >
+              <h4 class="font-semibold mb-2">Kết quả</h4>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div>
+                  <div class="text-slate-500">User</div>
+                  <div id="res-user" class="font-medium"></div>
+                </div>
+                <div>
+                  <div class="text-slate-500">Event</div>
+                  <div id="res-event" class="font-medium"></div>
+                </div>
+                <div class="md:col-span-2">
+                  <div class="text-slate-500">Items</div>
+                  <ul id="res-items" class="list-disc list-inside"></ul>
+                </div>
+                <div class="md:col-span-2">
+                  <div class="text-slate-500">Say text</div>
+                  <div id="res-say" class="font-medium"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Error panel -->
+          <div id="error" class="mt-4 hidden">
+            <div
+              class="rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800"
+            >
+              <div class="font-semibold mb-1">Lỗi</div>
+              <pre id="err-text" class="whitespace-pre-wrap"></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="mt-10 text-center text-xs text-slate-500">
+        © Smart Reminder — demo member/admin + smoke test /run
+      </footer>
+    </div>
+
+    <!-- =============== SCRIPT (GIỮ NGUYÊN LOGIC) =============== -->
+    <script>
+      // ===== CORS helper =====
+      (function corsHelper() {
+        const isFile =
+          location.origin === "null" || location.origin === "file://";
+        const is127 = location.hostname === "127.0.0.1";
+        if (!isFile && is127) {
+          document.getElementById("cors-tip").classList.remove("hidden");
+        }
+        const btn = document.getElementById("btn-switch-localhost");
+        if (btn) {
+          btn.addEventListener("click", () => {
+            const port = location.port ? `:${location.port}` : "";
+            const href = `${location.protocol}//localhost${port}${location.pathname}${location.search}${location.hash}`;
+            location.href = href;
+          });
+        }
+      })();
+
+      // ===== API BASE (đồng kiểu admin.html) =====
+      const isFile = location.protocol === "file:";
+      const hostHint =
+        location.hostname === "127.0.0.1" || isFile
+          ? "localhost"
+          : location.hostname || "localhost";
+      const API_BASE = isFile
+        ? "http://localhost:8000"
+        : `${location.protocol}//${hostHint}:8000`;
+
+      // ===== DOM =====
+      const $ = (sel) => document.querySelector(sel);
+      const btnRun = $("#btn-run");
+      const btnHealth = $("#btn-health");
+      const runIcon = $("#run-icon");
+
+      const hoursEl = $("#hours");
+      const useGoogleEl = $("#use_google");
+      const enableTTSEl = $("#enable_tts");
+      const useCameraEl = $("#use_camera");
+      const faceIdEl = $("#face_id");
+      const userSelectEl = $("#user_select");
+
+      const resWrap = $("#result");
+      const resUser = $("#res-user");
+      const resEvent = $("#res-event");
+      const resItems = $("#res-items");
+      const resSay = $("#res-say");
+
+      const errWrap = $("#error");
+      const errText = $("#err-text");
+
+      // Camera (đồng nhất khung & hành vi với admin.html)
+      const qCamWrap = $("#q-cam-wrap");
+      const qCam = $("#q-cam");
+      const qCamStatus = $("#q-cam-status");
+      const qShotImg = $("#q-shot-img");
+      const qCanvas = $("#q-canvas");
+      const btnQuickSnap = $("#btn-quick-snap");
+      const btnQuickRetake = $("#btn-quick-retake");
+      const btnAutoStart = $("#btn-auto-start");
+      const btnAutoStop = $("#btn-auto-stop");
+      const autoIndicator = $("#auto-indicator");
+      let qStream = null;
+      let autoTimerRef = null;
+      let autoBusy = false;
+
+      // ===== Helpers =====
+      function setLoading(loading) {
+        btnRun.disabled = loading;
+        runIcon.textContent = loading ? "⏳" : "▶";
+      }
+
+      function showError(msg) {
+        errText.textContent = msg;
+        errWrap.classList.remove("hidden");
+        resWrap.classList.add("hidden");
+      }
+
+      function showResult(payload) {
+        errWrap.classList.add("hidden");
+        resWrap.classList.remove("hidden");
+
+        const user = payload.user || {};
+        resUser.textContent = user.name
+          ? `${user.name} <${user.email || ""}>`
+          : "(Không xác định)";
+
+        const ev = payload.event || null;
+        if (ev) {
+          const t = ev.title || ev.summary || "(Không tiêu đề)";
+          const st =
+            ev.start && (ev.start.dateTime || ev.start.date)
+              ? ev.start.dateTime || ev.start.date
+              : "";
+          resEvent.textContent = st ? `${t} — ${st}` : t;
+        } else {
+          resEvent.textContent = "Không có sự kiện nào sắp diễn ra.";
+        }
+
+        resItems.innerHTML = "";
+        (payload.items || []).forEach((it) => {
+          const li = document.createElement("li");
+          li.textContent = it;
+          resItems.appendChild(li);
+        });
+
+        resSay.textContent = payload.say_text || "";
+      }
+
+      function escapeHtml(s) {
+        return String(s)
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;");
+      }
+
+      // ===== Prefill face_id from localStorage =====
+      (function restoreFaceId() {
+        try {
+          const last = localStorage.getItem("sr_last_face_id");
+          if (last) faceIdEl.value = last;
+        } catch {}
+      })();
+
+      // ===== Load users into select =====
+      async function loadUsers() {
+        try {
+          const r = await fetch(`${API_BASE}/users`);
+          if (!r.ok) return;
+          const j = await r.json();
+          const items = j.items || [];
+          userSelectEl.innerHTML = '<option value="">— Chọn user —</option>';
+          items.forEach((u) => {
+            const opt = document.createElement("option");
+            opt.value = u.face_id || "";
+            opt.textContent = `${u.name} (${u.face_id || "—"})`;
+            userSelectEl.appendChild(opt);
+          });
+        } catch (e) {
+          // ignore; có thể do CORS/mạng
+        }
+      }
+      loadUsers();
+
+      // chọn user -> điền face_id
+      userSelectEl.addEventListener("change", () => {
+        faceIdEl.value = userSelectEl.value || "";
+      });
+
+      // ===== Camera helpers (đồng bộ cách hiển thị với admin) =====
+      async function startQuickCam() {
+        try {
+          qStream = await navigator.mediaDevices.getUserMedia({
+            video: { facingMode: "user", width: { ideal: 640 } },
+            audio: false,
+          });
+          qCam.srcObject = qStream;
+          qCamStatus.textContent = "Camera preview: đang bật";
+          btnQuickSnap.disabled = false;
+          btnQuickRetake.disabled = true;
+          btnAutoStart.disabled = false;
+          btnAutoStop.disabled = true;
+        } catch (e) {
+          qCamStatus.textContent =
+            "Không mở được camera (trình duyệt). Bạn vẫn có thể dùng face_id.";
+          btnQuickSnap.disabled = true;
+          btnQuickRetake.disabled = true;
+          btnAutoStart.disabled = true;
+          btnAutoStop.disabled = true;
+        }
+      }
+      function stopQuickCam() {
+        if (qStream) {
+          qStream.getTracks().forEach((t) => t.stop());
+          qStream = null;
+        }
+        qCam.srcObject = null;
+        qCamStatus.textContent = "Camera preview: tắt";
+        btnQuickSnap.disabled = true;
+        btnAutoStart.disabled = true;
+        btnAutoStop.disabled = true;
+      }
+
+      function frameToDataURL(videoEl, targetW = 480) {
+        const vw = videoEl.videoWidth || 640;
+        const vh = videoEl.videoHeight || 480;
+        const W = Math.min(targetW, vw);
+        const H = Math.round(vh * (W / vw));
+        qCanvas.width = W;
+        qCanvas.height = H;
+        const ctx = qCanvas.getContext("2d");
+        ctx.drawImage(videoEl, 0, 0, W, H);
+        return qCanvas.toDataURL("image/jpeg", 0.9);
+      }
+
+      async function snapAndRecognizeOnce() {
+        if (!qStream) return;
+        const dataUrl = frameToDataURL(qCam, 560);
+        qShotImg.src = dataUrl;
+        qShotImg.classList.remove("hidden");
+        stopQuickCam();
+        btnQuickRetake.disabled = false;
+
+        const body = {
+          image_b64: dataUrl,
+          face_id: null,
+          use_google: !!useGoogleEl.checked,
+          hours: parseFloat(hoursEl.value) || 2,
+          enable_tts: !!enableTTSEl.checked,
+          fallback_local: false,
+        };
+        await sendRun(body);
+      }
+
+      function startAuto() {
+        if (autoTimerRef) return;
+        if (!qStream) {
+          // sẽ được bật khi người dùng tick "Dùng camera"
+          return;
+        }
+        btnAutoStart.disabled = true;
+        btnAutoStop.disabled = false;
+        autoBusy = false;
+        autoIndicator.textContent = "⏱️ Auto đang chạy (1s/lần).";
+
+        autoTimerRef = setInterval(async () => {
+          if (document.hidden || autoBusy || !qStream) return;
+          autoBusy = true;
+          const dataUrl = frameToDataURL(qCam, 480);
+          const body = {
+            image_b64: dataUrl,
+            face_id: null,
+            use_google: !!useGoogleEl.checked,
+            hours: parseFloat(hoursEl.value) || 2,
+            enable_tts: !!enableTTSEl.checked,
+            fallback_local: false,
+          };
+          await sendRun(body);
+          autoBusy = false;
+        }, 1000);
+      }
+      function stopAuto() {
+        if (autoTimerRef) {
+          clearInterval(autoTimerRef);
+          autoTimerRef = null;
+        }
+        autoBusy = false;
+        btnAutoStart.disabled = qStream ? false : true;
+        btnAutoStop.disabled = true;
+        autoIndicator.textContent = "—";
+      }
+
+      // Toggle camera preview
+      useCameraEl.addEventListener("change", async () => {
+        if (useCameraEl.checked) {
+          qCamWrap.classList.remove("hidden");
+          qShotImg.classList.add("hidden");
+          faceIdEl.disabled = true;
+          await startQuickCam();
+        } else {
+          stopAuto();
+          stopQuickCam();
+          qCamWrap.classList.add("hidden");
+          qShotImg.classList.add("hidden");
+          faceIdEl.disabled = false;
+        }
+      });
+
+      btnQuickSnap.addEventListener("click", snapAndRecognizeOnce);
+      btnQuickRetake.addEventListener("click", async () => {
+        qShotImg.classList.add("hidden");
+        await startQuickCam();
+        btnQuickRetake.disabled = true;
+      });
+      btnAutoStart.addEventListener("click", startAuto);
+      btnAutoStop.addEventListener("click", stopAuto);
+
+      // ===== /health =====
+      btnHealth.addEventListener("click", async () => {
+        setLoading(true);
+        try {
+          const r = await fetch(`${API_BASE}/health`, { method: "GET" });
+          if (!r.ok) throw new Error(`HTTP ${r.status} ${r.statusText}`);
+          const j = await r.json();
+          showResult({
+            user: { name: "—", email: "" },
+            event: { title: "Health OK", start: { dateTime: j.ts } },
+            items: [],
+            say_text: `Server status: ${j.status} @ ${j.ts}`,
+          });
+        } catch (e) {
+          const is127 = location.hostname === "127.0.0.1";
+          const hint = is127
+            ? "\n⚠️ Đang mở bằng 127.0.0.1. Bấm 'Chuyển sang localhost' ở banner trên hoặc mở file trực tiếp (double-click)."
+            : "";
+          showError(
+            `Không gọi được /health. Kiểm tra backend và CORS.${hint}\n${e}`
+          );
+        } finally {
+          setLoading(false);
+        }
+      });
+
+      // ===== /run =====
+      async function sendRun(body) {
+        try {
+          const r = await fetch(`${API_BASE}/run`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(body),
+          });
+
+          const text = await r.text();
+          let j;
+          try {
+            j = JSON.parse(text);
+          } catch {
+            j = { raw: text };
+          }
+
+          if (!r.ok) {
+            const detail = j && j.detail ? j.detail : r.statusText;
+            const cameraHints = ["FACE_LIBS_MISSING", "UNKNOWN_PERSON"];
+            const isCamError = cameraHints.includes(detail) || r.status === 500;
+            const extra = isCamError
+              ? "\n💡 Gợi ý: 1) Tắt 'Dùng camera' và nhập face_id (vd. 'phuc'), hoặc 2) Thêm ảnh vào thư mục embeddings/ rồi bật lại camera."
+              : "";
+            showError(`HTTP ${r.status}: ${detail}${extra}`);
+            return null;
+          }
+
+          showResult(j);
+          return j;
+        } catch (e) {
+          const is127 = location.hostname === "127.0.0.1";
+          const hint = is127
+            ? "\n⚠️ Đang mở bằng 127.0.0.1. Bấm 'Chuyển sang localhost' ở banner trên hoặc mở file trực tiếp (double-click)."
+            : "";
+          showError(
+            `Không gọi được /run. Kiểm tra backend/camera và CORS.${hint}\n${e}`
+          );
+          return null;
+        }
+      }
+
+      btnRun.addEventListener("click", async () => {
+        setLoading(true);
+        try {
+          if (useCameraEl.checked) {
+            // dùng camera → chụp ngay 1 frame để nhận diện
+            if (!qStream) await startQuickCam();
+            if (!qStream) {
+              showError(
+                "Không mở được camera (trình duyệt). Tắt 'Dùng camera' và nhập face_id để chạy thử."
+              );
+              return;
+            }
+            const dataUrl = frameToDataURL(qCam, 560);
+            const body = {
+              image_b64: dataUrl,
+              face_id: null,
+              use_google: !!useGoogleEl.checked,
+              hours: parseFloat(hoursEl.value) || 2,
+              enable_tts: !!enableTTSEl.checked,
+              fallback_local: false,
+            };
+            await sendRun(body);
+          } else {
+            // không dùng camera → cần face_id
+            const v = (faceIdEl.value || "").trim();
+            if (!v) {
+              showError(
+                "Bạn đã tắt 'Dùng camera' – vui lòng nhập face_id (ví dụ: phuc) hoặc chọn ở danh sách."
+              );
+              return;
+            }
+            try {
+              localStorage.setItem("sr_last_face_id", v);
+            } catch {}
+            const body = {
+              face_id: v,
+              image_b64: null,
+              use_google: !!useGoogleEl.checked,
+              hours: parseFloat(hoursEl.value) || 2,
+              enable_tts: !!enableTTSEl.checked,
+              fallback_local: false,
+            };
+            await sendRun(body);
+          }
+        } finally {
+          setLoading(false);
+        }
+      });
+
+      // Lifecycle cleanup
+      window.addEventListener("beforeunload", () => {
+        stopAuto();
+        stopQuickCam();
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) {
+          stopAuto();
+          stopQuickCam();
+        }
+      });
+    </script>
+  </body>
+</html>

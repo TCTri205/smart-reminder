@@ -1,0 +1,61 @@
+# --- Python build / cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.cache/
+pytest_cache/
+.coverage
+htmlcov/
+
+# --- Virtual envs ---
+.venv/
+.venv2/
+venv/
+env/
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Logs ---
+*.log
+
+# --- Dotenv secrets ---
+.env
+.env.*.local
+
+# --- Credentials / OAuth tokens (keep sample .env.example) ---
+credentials.json
+token_*.json
+# data/credentials.json
+data/token_*.json
+
+# --- Runtime data you don't want in git ---
+# data/reminders_log.json
+# data/*_log.json
+
+# Keep canonical seed data
+# !data/users.json
+# !data/labels.json
+# !data/events.json
+
+# --- Embeddings cache/artifacts ---
+embeddings/**
+!embeddings/README.md
+
+# --- Binary artifacts (audio, arrays) ---
+*.mp3
+**/*.npy
+
+# --- Node (if you ever test a static server) ---
+node_modules/
+npm-debug.log*
+yarn-error.log*

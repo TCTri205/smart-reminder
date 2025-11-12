@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "user_id": 5,
+    "label": "Di hoc",
+    "default_items": [
+      "Vở",
+      "Bút"
+    ]
+  }
+]

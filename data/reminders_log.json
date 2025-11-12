@@ -1,0 +1,1319 @@
+[
+  {
+    "user_email": "phuc@example.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T02:22:16.946619+07:00"
+  },
+  {
+    "user_email": "phuc@example.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T02:34:12.872195+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T02:40:54.086403+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "0laj2t20rg1tgmbfkl433s2i55",
+    "items": [
+      "Ba lô",
+      "Bút",
+      "Laptop",
+      "Sạc",
+      "Thẻ nhân viên"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T02:41:35.517948+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "0laj2t20rg1tgmbfkl433s2i55",
+    "items": [
+      "Ba lô",
+      "Bút",
+      "Laptop",
+      "Sạc",
+      "Thẻ nhân viên"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T03:03:50.268154+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "0laj2t20rg1tgmbfkl433s2i55",
+    "items": [
+      "Ba lô",
+      "Bút",
+      "Laptop",
+      "Sạc",
+      "Thẻ nhân viên"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T03:04:00.526913+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "0laj2t20rg1tgmbfkl433s2i55",
+    "items": [
+      "Ba lô",
+      "Bút",
+      "Laptop",
+      "Sạc",
+      "Thẻ nhân viên"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T03:04:29.774803+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T03:27:15.967957+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T03:29:35.424595+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T03:29:37.969524+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "0laj2t20rg1tgmbfkl433s2i55",
+    "items": [
+      "Vở",
+      "Bút",
+      "Laptop",
+      "Sạc",
+      "Thẻ nhân viên"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T03:32:13.609917+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T09:54:28.789595+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T10:09:35.216613+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T10:10:18.628574+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T10:17:16.089352+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T10:17:39.325996+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T10:28:31.514380+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T10:28:41.620253+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T11:11:46.948822+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T22:58:03.636332+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:01:05.824150+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:01:20.811501+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:02:56.301346+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:06:23.700602+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:09:19.651221+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:10:02.922715+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:17:27.311619+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:17:37.536514+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:17:56.823223+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:18:03.906302+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:18:41.440400+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:18:42.978053+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:18:52.143618+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:27:52.426345+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:27:57.643438+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:28:02.848426+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:28:11.731534+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:28:52.042068+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:29:10.566567+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:38:11.481380+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:38:23.017126+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:38:54.236174+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:39:51.073147+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:40:47.944038+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-08T23:49:16.202878+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-09T00:00:42.314282+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-09T00:01:10.685377+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-09T00:04:17.723183+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "ts": "2025-11-09T00:22:07.734954+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Hiện tại bạn không có sự kiện nào sắp diễn ra Trong 2 giờ tới bạn không có lịch nào.",
+    "ts": "2025-11-09T01:19:19.724737+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Hiện tại bạn không có sự kiện nào sắp diễn ra Trong 2 giờ tới bạn không có lịch nào.",
+    "ts": "2025-11-09T01:19:26.681142+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Hiện tại bạn không có sự kiện nào sắp diễn ra Trong 2 giờ tới bạn không có lịch nào.",
+    "ts": "2025-11-09T01:19:44.930383+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 02:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T01:21:09.637668+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 02:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T01:21:26.587782+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 02:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T01:22:08.861659+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 02:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T02:26:56.946194+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 02:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T02:27:22.052883+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 03:15, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T02:28:58.708878+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:15, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T14:37:42.305964+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:15, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T14:38:02.321645+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:15, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T14:38:15.027244+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:14:06.893161+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:15:03.736288+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:16:52.822980+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:17:36.632544+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:27:27.993425+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:29:14.602083+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:29:47.777030+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:00, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:30:58.548001+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:33:33.378524+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:36:00.953292+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:36:04.894316+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:42:33.917452+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:42:42.880767+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:42:46.980236+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T15:42:53.775523+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 16:30, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:28:26.518977+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Hiện tại bạn không có sự kiện nào sắp diễn ra Trong 2 giờ tới bạn không có lịch nào.",
+    "ts": "2025-11-09T16:31:06.619008+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": null,
+    "items": [],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Hiện tại bạn không có sự kiện nào sắp diễn ra Trong 2 giờ tới bạn không có lịch nào.",
+    "ts": "2025-11-09T16:31:28.928316+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:31:41.636732+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:35:04.610886+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:35:05.973190+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:35:38.563693+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:42:57.393988+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:50:44.856357+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:56:40.845258+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:56:54.838669+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:56:55.761881+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:56:56.800814+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:56:58.127393+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:57:01.768683+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:57:17.604989+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T16:57:18.725489+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 17:45, 09/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-09T17:01:59.757558+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:01:39.656874+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:05:03.398825+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:05:17.840505+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:04.316546+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:06.111929+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:12.281606+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:13.293155+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:14.284923+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:19.289574+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:22.269778+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:39.993728+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:06:41.352374+07:00"
+  },
+  {
+    "user_email": "truongtrivn123@gmail.com",
+    "event_id": "6qibif6s58iejuhl3ec9rojom0",
+    "items": [
+      "Vở",
+      "Bút",
+      "cặp",
+      "sạc"
+    ],
+    "confirmed": false,
+    "confirm_mode": "none",
+    "say_text": "Xin chào TCT. Sắp tới bạn có Học bài [#Di học] lúc 15:00, 12/11/2025. Nhớ mang: Vở, Bút, cặp và sạc.",
+    "ts": "2025-11-12T14:07:20.585264+07:00"
+  }
+]
